@@ -1,4 +1,4 @@
-# 💡 Jeju Doldam WIKI 🪶
+# Jeju Doldam WIKI🪶
 
 
 > 이 공간은 프로젝트의 공식 문서 저장소입니다.
