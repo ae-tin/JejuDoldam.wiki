@@ -7,7 +7,7 @@
 <h2>📑 Project </h2>
 <ul>
   <li>
-    <a href="https://docs.google.com/spreadsheets/d/1PMK9nrJ3N3j793adXw2Q5eaQKRwdg_aX2TSQwUUJtMk/edit?usp=sharing">
+    <a href="">
     기능명세서
     </a>
   </li>
@@ -15,15 +15,15 @@
 
 <h2>⚙️ Guide</h2>
   <ul>
-    <li><a href="Git-Collaboration-Guide">Git Guide (협업)</a></li>
-    <li><a href="Git-Review-Guide">PR & Review Guide</a></li>
+    <li><a href="https://github.com/ae-tin/JejuDoldam/wiki/Git-Collaboration-Guide">Git Collaboration Guide</a></li>
+    <li><a href="https://github.com/ae-tin/JejuDoldam/wiki/Github-Project-PR&Review-Guide">Github Project PR & ReviewGuide</a></li>
   </ul>
 
 <h2>🧱 Convention </h2>
   <ul>
     <li><a href="https://github.com/ae-tin/JejuDoldam/wiki/Code-Convention">Code Convention</a></li>
-    <li><a href="https://github.com/13aek/finbot/wiki/Git-Convention">Git Convention</a></li>
-    <li><a href="https://github.com/13aek/finbot/wiki/GitHub-Convention">GitHub Convention</a></li>
+    <li><a href="https://github.com/ae-tin/JejuDoldam/wiki/Git-Convention">Git Convention</a></li>
+    <li><a href="https://github.com/ae-tin/JejuDoldam/wiki/Github-management-Convention">Github Management Convention</a></li>
   </ul>
 </details>
 
@@ -34,16 +34,15 @@
     Library
   </summary>
     <ul>
-      <li><a href="https://github.com/13aek/finbot/wiki/Black-Formatter-&-isort">Black Formatter & isort 사용 이유와 기능</a></li>
+      <li>예정</li>
     </ul>
 </details>
 <details>
   <summary>
-  AI
+  Python
   </summary>
     <ul>
-      <li><a href="Langgraph">Langgraph 이해 및 적용</a></li>
-      <li><a href="Python-Asynchronous-Programming">파이썬 비동기 프로그래밍</a></li>
+      <li><a href="https://github.com/ae-tin/JejuDoldam/wiki/Python-Asynchronous-Programming">파이썬 비동기 프로그래밍</a></li>
     </ul>
 </details>
 
