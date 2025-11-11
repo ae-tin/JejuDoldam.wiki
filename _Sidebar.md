@@ -21,8 +21,8 @@
 
 <h2>🧱 Convention </h2>
   <ul>
+    <li><a href="https://github.com/ae-tin/JejuDoldam/wiki/Code-Convention">Code Convention</a></li>
     <li><a href="https://github.com/13aek/finbot/wiki/Git-Convention">Git Convention</a></li>
-    <li><a href="https://github.com/13aek/finbot/wiki/Code-Convention">Code Convention</a></li>
     <li><a href="https://github.com/13aek/finbot/wiki/GitHub-Convention">GitHub Convention</a></li>
   </ul>
 </details>
